@@ -7,9 +7,26 @@
     <link href="stylesheet.css" rel="stylesheet">
 </head>
 <body>
-    <header>
+    <div id="container">
         <h1>Random Recipe</h1>
-    </header>
+
+        <div class="row">
+            <div class="col-5">
+                <img id="meal-img" src="images/meal.jpeg" alt="Random meal">
+                <h2 id="meal-name">Vegetable Rice</h2>
+                <button id="youTube" target="_blank">Watch on YouTube</button>
+                <h3>Ingredients</h3>
+                <ul id="ingredients"></ul>
+            </div>
+
+            <div class="col-7">
+                <h3>Instructions</h3>
+                <p id="instructions"></p> 
+                <button id="new-btn">New Recipe</button>
+            </div>
+        </div>  
+    </div>
+      
 
 
     <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>

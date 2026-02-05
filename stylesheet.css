@@ -1,14 +1,94 @@
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 body {
     width: 100%;
-    min-height: 100vh;
+    height: 100%;
+    text-align: center;
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
+    background-image: linear-gradient(to right, #eea2a2 0%, #bbc1bf 19%, #57c6e1 42%, #b49fda 79%, #7ac5d8 100%);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+h1 {
+    margin: 30px 0;
+    text-shadow: 5px 10px 10px rgba(85, 49, 226, 0.2), 6px 15px 10px rgba(174, 16, 126, 0.4);
+    color: #333;
+}
+
+.row {
+    display: flex;
+    justify-content: space-around;
+    gap: 5px;
+    margin: 0 auto;
+}
+
+img {
+    border: 5px solid grey;
+    width: 100%;
+    border-radius: 20px;
+}
+
+#youTube {
+    padding: 15px 20px;
+    border: none;
+    margin-top: 5px;
+    font-size: medium;
+    border-radius: 10px;
+    cursor: pointer;
+    background-image: linear-gradient(to top, #ff0844 0%, #ffb199 100%);
+    color: white;
+    transition: all 0.3s ease;
+}
+#youTube:hover {
+    transform: scale(1.2);
+}
+
+#ingredients {
+    list-style: square;
+    list-style-position: outside;
+    text-align: left;
+}
+
+#ingredients li {
+    margin-top: 10px;
+    font-style: italic;
+}
+
+h3 {
+    text-decoration: underline;
+}
+#new-btn {
+    padding: 20px 25px;
+    border: none;
+    border-radius: 15px;
+    font-size: medium;
+    background-image: linear-gradient(-225deg, #77FFD2 0%, #6297DB 48%, #1EECFF 100%);
+    margin-top: 60px;
+    cursor: pointer;
+    transition: all 0.3s ease
+}
+#new-btn:hover {
+    transform: scale(1.2)
+}
+
+#instructions {
+    white-space: pre-line; 
+}
+
+
+.col-7 {
+    border: none;
+    border-radius: 20px;
+    width: 40%;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+
+}
+
+.col-5 {
+    width: 40%;
+    border: none;
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
 }
