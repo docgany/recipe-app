@@ -28,6 +28,7 @@ async function fetchRandomRecipe() {
             .filter(s => s !== "");
 
         document.getElementById("instructions").innerHTML = steps.join("<br><br>");
+        //instructions.steps.style.textDecoration = 'underline'
 
 
         // Build ingredients list
