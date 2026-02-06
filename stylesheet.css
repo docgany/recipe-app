@@ -1,12 +1,20 @@
 body {
     width: 100%;
+    max-width: 900px;
     height: 100%;
     text-align: center;
-    display: flex;
-    flex-direction: column;
+    margin: 40px auto;
+    padding: 20px;
     background-image: linear-gradient(to right, #eea2a2 0%, #bbc1bf 19%, #57c6e1 42%, #b49fda 79%, #7ac5d8 100%);
     background-repeat: no-repeat;
     background-size: cover;
+    transition: background 0.3s ease , color 0.3 ease;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
 }
 
 h1 {
@@ -15,17 +23,69 @@ h1 {
     color: #333;
 }
 
-.row {
-    display: flex;
-    justify-content: space-around;
-    gap: 5px;
-    margin: 0 auto;
+.dark-mode {
+    background: #121212;
+    color: #f1f1f1;
+}
+
+/*Spinner*/
+.spinner {
+    width: 50px;
+    height: 50px;
+    border: 5px solid #ddd;
+    border-top-color: #ff7043;
+    border-radius: 50%;
+    animation: spin 0.8s linear infinte;
+    margin: 20px auto;
+}
+
+.hidden {
+    display: none;
+}
+
+@keyframes spin {
+    to {transform: rotate(360deg);}
+}
+
+/*Error Box*/
+.error {
+    background: #ffdddd;
+    color: #a30000;
+    padding: 10px;
+    border-left: 4px solid #a30000;
+    margin-bottom: 15px;
+}
+
+/*Fade-in animation*/
+.fade-in {
+    from { opacity: 0; transform: translateY(10px);}
+    to { opacity: 1; transform: translateY(0);}
 }
 
 img {
-    border: none;
-    width: 100%;
+    width: 80%;
+    border: 5px solid grey;
     border-radius: 20px;
+    margin-bottom: 20px;
+    object-fit: cover;
+    margin-top: 20px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px, rgba(10, 37, 64, 0.35) 0px -2px 6px 0px inset;
+}
+
+button {
+    padding: 20px 25px;
+    margin: 10px;
+    background: #ff7043;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    font-size: medium;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff5722;
+    transform: scale(1.2);
 }
 
 #meal-name {
@@ -34,7 +94,7 @@ img {
     text-shadow: 4px 4px 5px rgba(0, 173, 200, 0.8);
 }
 
-#youTube {
+/*#youTube {
     padding: 25px 30px;
     border: none;
     margin: 20px 0;
@@ -47,7 +107,9 @@ img {
 }
 #youTube:hover {
     transform: scale(1.2);
-}
+}*/
+
+
 
 #ingredients {
     list-style: square;
@@ -63,6 +125,7 @@ img {
 h3 {
     text-decoration: underline;
 }
+
 #new-btn {
     padding: 20px 25px;
     border: none;
@@ -73,28 +136,34 @@ h3 {
     cursor: pointer;
     transition: all 0.3s ease
 }
-#new-btn:hover {
-    transform: scale(1.2)
-}
 
 #instructions {
     white-space: pre-line; 
 }
 
-
-.col-7 {
-    border: none;
-    border-radius: 20px;
-    width: 40%;
-    padding: 10px;
-    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
-
+/*Grid Layout*/
+#recipe-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
 }
 
-.col-5 {
-    width: 40%;
-    border: none;
-    border-radius: 20px;
+.grid-card {
+    background: #fafafa;
     padding: 10px;
-    box-shadow: rgba(0, 0, 0, 0.17) 0px -23px 25px 0px inset, rgba(0, 0, 0, 0.15) 0px -36px 30px 0px inset, rgba(0, 0, 0, 0.1) 0px -79px 40px 0px inset, rgba(0, 0, 0, 0.06) 0px 2px 1px, rgba(0, 0, 0, 0.09) 0px 4px 2px, rgba(0, 0, 0, 0.09) 0px 8px 4px, rgba(0, 0, 0, 0.09) 0px 16px 8px, rgba(0, 0, 0, 0.09) 0px 32px 16px;
+    border-radius: 8px;
+    transition: transform 0.2s;
 }
+
+.grid-card:hover {
+    transform: scale(1.03);
+}
+
+.grid-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+
+
